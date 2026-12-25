@@ -1,4 +1,4 @@
-[Uploading index (2).html…]()
+[Uploading index.html…]()
 <!doctype html>
 <html lang="el">
 <head>
